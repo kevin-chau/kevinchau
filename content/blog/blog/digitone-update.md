@@ -29,7 +29,7 @@ Luckily the support page has a direct download link for `C6 SysEx Manager + Manu
 
 At this point I'm praying to god C6 is compatible with macOS, but I'm doubtful because it's been a long time since Apple made the switch from OSX to macOS and even longer since Elektron updated C6. Opening up the `.dmg` file confirmed my suspicions, I was promptly notified by macOS that C6 was not compatible:
 
-![c6update](/assets/c6update.png)
+![c6update](./assets/c6update.png)
 
 ## Is Elektron C6 SysEx tool dead? Yup. Enter SysEx Librarian
 
@@ -52,13 +52,13 @@ There's an Elektronauts [post](https://www.elektronauts.com/t/how-do-i-update-di
 
 After this step, SysEx Librarian should now look like this:
 
-![sysexlibrarian](/assets/sysexlibrarian.png)
+![sysexlibrarian](./assets/sysexlibrarian.png)
 
 #### 4. Press `Play` in SysEx Librarian
 
 You should now see a progress bar, showing the number of messages and the amount of data sent to the Digitone, as well as a progress bar on the Digitone itself saying "OS UPGRADDE RECEIVING. Interesetingly, I noted that the update sysex file contained 11094 messages. At 400/11094 messages, it had sent rougly 50 KB of data. That's pretty darn slow. 
 
-![sysexprogress](/assets/sysexprogress.png)
+![sysexprogress](./assets/sysexprogress.png)
 
 It goes without saying that you do not want to unplug your Digitone during this process, or you'll completely brick it. It's also a shame that the transfer is so slow, because even an unexpected power failure in your house or surge protector could kill your Digitone. Definitely take into consideration the stability of your power source while doing this update, and maybe even consider having some sort of backup power solution. I'm actually writing this post as the transfer is happening, and I'm estimating it takes no less than 20 minutes of uninterrupted power. Elektron, please come up with a better update solution on your next iteration of the Digitone, we will all greatly appreciate it.
 
@@ -70,7 +70,7 @@ Finally equipped with Portamento, I went back to the youtube tutorial I was foll
 ### Epilogue: A note on Elektron Transfer
 There is an official Elektron application with macOS compatibility called [Transfer](https://www.elektron.se/support/?connection=transfer#resources), but it looks like they haven't updated it to work with Digitone yet. When I tried using it, I got this error:
 
-![elektrontransfererror](/assets/elektrontransfererror.png)
+![elektrontransfererror](./assets/elektrontransfererror.png)
 
 It works with a lot of their other instruments, but specifically not Digitone. Their last udpate was in March 2018, which was long enough ago that they should have added Digitone support by now. There really is no reason that I should have to use SysEx Librarian to manually update my Digitone. Elektron, please update your SysEx tools.
 

@@ -32,10 +32,10 @@ Of course, if the stock market were to completely collapse tommorrow, there is a
 All of this got me thinking-- How does Bitcoin's performance compare to the stock market performance in the last 5 years or so since it gained widespread adoption and acceptance? One way to do this is to compare the price of Bitcoin with any number of stock market indexes such as the [S&P500](https://finance.yahoo.com/quote/%5EGSPC/) or [Dow Jones Industrial Average](https://finance.yahoo.com/quote/%5EDJI/). Surprisingly, not much turns up when I googled "S&P500 vs BTC", so I went about compiling this data for myself. Luckily, this data is very easily accessed on Yahoo Finance, so I downloaded some CSVs and fired up my computer's spreadsheet application for the first time in years to make a quick little chart. Here are my results:
 
 > #### S&P500 vs. BTC from 2014 to Present, logarithmic scale.
-![sp500btc](/assets/data/sp500btc.jpg)
+![sp500btc](./assets/data/sp500btc.jpg)
 
 > #### DJIA vs. BTC from 2014 to Present, logarithmic scale.
-![djiabtc](/assets/data/djiabtc.jpg)
+![djiabtc](./assets/data/djiabtc.jpg)
 
 
 ### Okay, so what do these charts tell us?

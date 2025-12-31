@@ -4,7 +4,7 @@ date: 2020-03-18T14:00:00.000Z
 title: I made an Electric Piano using Ableton's Operator
 description: An FM Synthesis based EP Instrument Rack for Ableton Live
 ---
-![Electric Piano](/assets/ep.png)
+![Electric Piano](./assets/ep.png)
 
 Hello! I've been diving into sound design and specifically FM synthesis lately with Operator and the Elektron Digitone. Today I made a fairly convincing electric piano in Ableton Live and I wanted to share it / post it to this blog for archiving.
 

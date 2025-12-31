@@ -44,11 +44,11 @@ The next step is putting the Digitakt in update mode. Navigate to `Settings > Sy
 
 Then I went ahead and fired up Transfer since I already had it installed from yesterday's experiments. In the `MIDI in` drop-down, I selected `Elektron Digitakt Digitakt in 1` and for `MIDI out` I selected `Elektron Digitakt Digitakt out 1`. Your configuration should look like this:
 
-![transferconfiguration](/assets/transferconfiguration.png)
+![transferconfiguration](./assets/transferconfiguration.png)
 
 Then I clicked the `Connect` button, which brought me to the following interface:
 
-![transferinterface](/assets/transferinterface.png)
+![transferinterface](./assets/transferinterface.png)
 
 I dragged the update file `Digitakt_OS1.11.syx` into Elektron Transfer which immediately sent it to the Digitakt, but to my surprise, the Digitakt ejected itself from update mode back to the System settings menu with the error "UPGRADE FAILED CHECKSUM ERROR". Huh. I thought maybe the sysex update file was corrupted, so I tried redownloading it again but kept getting the same failure. Googling this issue, I found [this](https://www.elektronauts.com/t/update-digitakt-from-1-11beta-to-1-11-fails/100402) Elektronauts post which seems to suggest that it's a bug with macOS 10.15 Catalina, and that updating with Transfer should be possible from a Windows computer, the alternative for Mac users being -- you guessed it -- SysEx Librarian. Since I'm too lazy to move my Digitakt over to my PC, I guess we're going with Sysex Librarian again.
 

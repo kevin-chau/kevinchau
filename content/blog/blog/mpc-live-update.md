@@ -20,11 +20,11 @@ Updating the MPC should be pretty straight forward. Since version 2.6, it's been
 
 First I went over to the MPC Live support page and then navigated to their [downloads](https://www.akaipro.com/mpc-live) section. Since I'm a hardcore mac user, I selected the file called "MPC X/Live/One-2.7.2 Firmware Update (Mac)" to download. This gives you a nice little zip file that when extracted has the Application called "MPC Live 2.7.2 Updater". Double clicking on it pop opened macOS's standard warning that says the developer can't be verified, but since I trust AKAI didn't put any malware in their updater, I went ahead and opened it *anyway* by going to the "Security & Privacy" page in macOS's System Preferences. Annoying, but whatever.
 
-![updatempc](/assets/updatempc.png)
+![updatempc](./assets/updatempc.png)
 
 Cool. Super simple interface with one button. Let's click it:
 
-![updatempc2](/assets/updatempc2.png)
+![updatempc2](./assets/updatempc2.png)
 
 My MPC Live was already connected via USB so I was hoping it would auto detect but it's pretty standard for you to have to put your instrument into some sort of special update mode whenever you update firmware. I assume it's for safety reasons so you don't accidentally update.
 
@@ -32,13 +32,13 @@ Following the instructions, I went to the settings > INFO > Shift + Update. The 
 
 After restarting the MPC, I tried clicking the update button in the software on my computer again. No detect. A quick unplug-and-plug-back-in did the trick, but this time the software asked me to connect the MPC live to a power source (did I mention I was using the MPC in battery mode, and it still had 39% despite not being fully charged -- or used -- in several months?).
 
-![updatempc3](/assets/updatempc3.png)
+![updatempc3](./assets/updatempc3.png)
 
 Again, this is pretty standard when updating any device. If your device runs out of power when updating, you'll probably brick it and have to send it in to get fixed.
 
 After plugging in the power cable, the update was finally under way!
 
-![updatempc4](/assets/updatempc4.png)
+![updatempc4](./assets/updatempc4.png)
 
  Once the transfer was complete, the MPC restarted itself and then there was one more screen confirming the update. That's it folks, your MPC Live is now on the latest firmware! Right away I saw a fancy new interface, but I went ahead and navigated to settings > INFO again to double check the firmware version number, cause you know, version numbers matter. 2.7.2 Baby!
 

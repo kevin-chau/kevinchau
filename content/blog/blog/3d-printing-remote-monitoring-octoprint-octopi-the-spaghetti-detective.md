@@ -10,7 +10,7 @@ OctoPi itself is not too bad to set up, but it's probably the more difficult of 
 
 Once you've got OctoPi on your Raspberry Pi and you've physically connected the Pi to your printer, you'll be able to launch jobs through your web browser by navigating to the URL `octopi`. It's pretty awesome, no more copying GCODE onto an SD card and then walking over to your printer. You can pretty much do all the controlling from your browser, cause there's a nice little interface:
 
-![octopi interface](/assets/octopi-interface.png "octopi interface")
+![octopi interface](./assets/octopi-interface.png "octopi interface")
 
 The webcam part is really cool, and should be easy to set up too. I had some trouble with my specific webcam, a Logitech Quickcam Pro 9000, but I found [this](https://community.octoprint.org/t/usb-webcam-randomly-connects-and-not-connect-on-startup-to-octopi/11805/5) to be pretty helpful. Basically, I had to kill the mjpg_streamer process on the pi (`sudo pkill mjpg_streamer`), then I configured the pi to use YUVY instead of MJPEG by adding a `-y` option to the file `/boot/octopi.txt`:
 
@@ -26,7 +26,7 @@ I think the killer feature that it has over its predecessor is it's AI-enhanced 
 
 Anyways, setting up The Spaghetti Detective was dead simple compared to OctoPi. Just sign up with your Google or Facebook account, and then connect it to your OctoPi via their plugin (you'll have to copy an access token essentially). Now you'll be able to login from any device in the world and have access to your webcam and printer!
 
-![](/assets/spaghettidetectiveinterface.png)
+![](./assets/spaghettidetectiveinterface.png)
 
 Unfortunately, there's the issue of pricing tiers with The Spaghetti Detective. There's a free tier, but since I only started using it I'm not sure how limited it really is. All I really wanted was webcam monitoring, so it's probably good enough for that. I think the paid tiers give you more hours for the failure detection, but I probably won't be using the failure detection so much, as I don't really plan on using this setup as an excuse to leave my house and printer unattended for hours. I don't think this is a totally fool-proof setup, and should not be considered a safe way to ensure your house doesn't burn down. Remember folks, there's always a risk of fire when you're using 3D printers, especially cause the technology is still in its infancy.
 

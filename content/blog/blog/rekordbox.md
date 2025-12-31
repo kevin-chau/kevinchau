@@ -35,7 +35,7 @@ Pretty simple huh? Not necessarily obvious, but it's definitely a straight forwa
 
 #### 1. Create a playlist on your USB with every single track
 
-![alltracksplaylist](/assets/alltracksplaylist.jpg)
+![alltracksplaylist](./assets/alltracksplaylist.jpg)
 
 The name of the playlist actually doesn't matter. You can name it "All Songs", "Everything", "My Collection", whatever, but since I believe this should be an automatic playlist that rekordbox should maintain for you (or at least give us a way to import all the tracks damn it), I gave it the exact same name as the actual feature you'll see above the `Playlists` folder in the sidebar.
 
@@ -43,13 +43,13 @@ After you create the playlist, go to the actual "All Tracks" collection, select 
 
 #### 2. Import the playlist containing all your tracks, making sure to select the "Copy" option
 
-![importall](/assets/importall.png)
+![importall](./assets/importall.png)
 
 Right click on your new mega playlist, and import the thing into your collection. Definitely select the copy option, like in the Pioneer DJ article I linked above. Cool, you now have local copies of all your tracks, but none of the playlists!
 
 #### 3. Copy over your actual playlists, but skip copying the files!
 
-![importplaylist](/assets/importplaylist.png)
+![importplaylist](./assets/importplaylist.png)
 
 Here's the last step, it's a little tricky so I'll explain exactly what's happening here. What we're going to do is copy over each playlist one at a time, similar to the advice given in the Pioneer DJ article, but we're NOT going to copy over all the tracks, just the playlist information.
 
