@@ -4,7 +4,7 @@ date: 2020-02-21T14:00:00.000Z
 title: Updating my Elektron Digitone to OS 1.21
 description: Updating from OS 1.10A to OS 1.21, and a closer look at SysEx tools in the era of macOS
 ---
-![digitone](https://media.sweetwater.com/api/i/q-82__ha-881632ee9fc14431__hmac-2d2a94fa1a40e745f631db12455dad50be90f42e/images/items/750/DigiTone-large.jpg)
+![digitone](./assets/DigiTone-large.jpg)
 So today I was following [this](https://www.youtube.com/watch?v=j7Y0DBsFtm4) tutorial for creating 303 acid bass sounds on the Elektron [Digitone](https://www.elektron.se/products/digitone/) when I noticed that my Digitone was missing the portamento feature. I've been updating all my music equipment lately so I figured that I was behind a few firmware versions. A quick power reset of my Digitone confirmed it was on OS 1.10A, "operating system" apparently being the term Elektron likes to use to mean firmware.
 
 Heading over to the [Digitone support page](https://www.elektron.se/support/?connection=digitone#resources), I found their latest release is OS 1.21. I'm quite behind, so time for an update! I also reminded that I'm yet to try out the Overbridge 2.0 beta, but I'll get to that another time.

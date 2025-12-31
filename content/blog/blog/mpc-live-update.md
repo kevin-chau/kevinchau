@@ -4,7 +4,7 @@ date: 2020-02-10T22:14:00.000Z
 title: How to Update your MPC Live to Firmware v2.7
 description: Firmware update walkthrough for the MPC Live
 ---
-![MPC Live Firmware 2.7](https://www.akaipro.com/assets/images/news/Force_MPC_Ableton_Web_Banner.jpg)
+![MPC Live Firmware 2.7](./assets/Force_MPC_Ableton_Web_Banner.jpg)
 Hey folks! Today I finally took my dusty old MPC Live off the shelf because I needed a controller for an Ableton drum synthesis tutorial I was following and it was the only instrument I had with velocity-sensitive pads -- perfect for finger drumming.
 
 After plugging in the MPC to my macbook via a USB cable and powering it on (holy moly there's still charge in the built-in battery?), I was suprised to see that there was no MIDI input showing up in Ableton despite me hammering away at the pads. Well, turns on this isn't exactly a feature that is directly supported. There is a "MIDI CONTROL" mode built it, but this sends out MIDI information through the 5 pin DIN output, and me being too lazy to dig out my MIDI cable to connect to my audio interface, I decided to look for another solution.
